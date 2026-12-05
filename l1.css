@@ -1,0 +1,42 @@
+* {
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+video, img {
+    height: 10vh;
+}
+body {
+    font-size: 0;
+    overflow:hidden;
+}
+.box {
+    display: inline-block;
+    height: 10vh;
+    width: calc(10vh * 16 / 9);
+    background-color: white;
+    vertical-align: top;
+}
+section video {
+    position: absolute;
+    width: 30vw;
+    height: auto;
+    top: 50vh;
+    transform: translate(-50%, -50%);
+}
+
+.v1 video {
+    left: 35vw;
+}
+
+.v2 video {
+    left: 65vw;
+}
+p {
+    position: absolute;
+    top: calc(50vh + 30vw * 9 / 32);
+    width: 100%;
+    font-size: 16px;
+    color: black;
+    text-align: center;
+}

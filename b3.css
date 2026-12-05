@@ -1,0 +1,35 @@
+* {
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+video, img {
+    height: 10vh;
+}
+body {
+    font-size: 0;
+    overflow:hidden;
+}
+section video {
+    position: fixed;
+    width: 60vw;
+    height: auto;
+    top: 50vh;
+    left: 50vw;
+    transform: translate(-50%, -50%);
+    z-index: 999;
+}
+.box {
+    display: inline-block;
+    height: 10vh;
+    width: calc(10vh * 16 / 9);
+    background-color: white;
+    vertical-align: top;
+}
+p {
+    position: fixed;
+    top: calc(50vh + 60vw * 9 / 32);
+    width: 100%;
+    font-size: 16px;
+    text-align: center;
+}

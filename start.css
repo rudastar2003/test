@@ -1,0 +1,25 @@
+* {
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+video, img {
+    height: 10vh;
+}
+body {
+    font-size: 0;
+}
+section {
+    position: absolute;
+    top: 50vh;
+    left: 50vw;
+    transform: translate(-50%, -50%);
+}
+p {
+    position: absolute;
+    top: 100%;
+    width: 100%;
+    font-size: 16px;
+    color: black;
+    text-align: center;
+}

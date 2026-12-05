@@ -1,0 +1,15 @@
+* {
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+video, img {
+    height: 10vh;
+}
+body {
+    font-size: 0;
+}
+section img {
+    width: 100%;
+    height: auto;
+}

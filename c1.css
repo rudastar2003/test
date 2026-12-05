@@ -1,0 +1,25 @@
+* {
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+video, img {
+    height: 10vh;
+}
+body {
+    font-size: 0;
+    overflow: hidden;
+}
+.v1 video {
+    position:relative;
+    width: 40%;
+    height: auto;
+    z-index: 1;
+}
+.v2 video {
+    position:absolute;
+    top: 10vh;
+    width: 100%;
+    z-index: 0;
+    height: auto;
+}
