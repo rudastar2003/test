@@ -26,10 +26,3 @@ section video {
     background-color: white;
     vertical-align: top;
 }
-p {
-    position: fixed;
-    top: calc(50vh + 60vw * 9 / 32);
-    width: 100%;
-    font-size: 16px;
-    text-align: center;
-}

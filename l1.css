@@ -32,11 +32,3 @@ section video {
 .v2 video {
     left: 65vw;
 }
-p {
-    position: absolute;
-    top: calc(50vh + 30vw * 9 / 32);
-    width: 100%;
-    font-size: 16px;
-    color: black;
-    text-align: center;
-}
