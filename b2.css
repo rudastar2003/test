@@ -25,3 +25,10 @@ section video {
     transform: translate(-50%, -50%);
     z-index: 999;
 }
+/* top-row-10vw */
+body > img, body > video, body > section.box {
+    width: 10vw;
+    height: 5.625vw;
+    object-fit: cover;
+    vertical-align: top;
+}

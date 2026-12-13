@@ -30,7 +30,14 @@ body {
 .v2 video {
     z-index:1;
     position:absolute;
-    top:10vh;
+    top: 5.625vw;
     width:100%;
     height:auto;
+}
+/* top-row-10vw */
+body > img, body > video, body > section.box {
+    width: 10vw;
+    height: 5.625vw;
+    object-fit: cover;
+    vertical-align: top;
 }

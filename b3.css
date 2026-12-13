@@ -26,3 +26,17 @@ section video {
     background-color: white;
     vertical-align: top;
 }
+p {
+    position: fixed;
+    top: calc(50vh + 60vw * 9 / 32);
+    width: 100%;
+    font-size: 16px;
+    text-align: center;
+}
+/* top-row-10vw */
+body > img, body > video, body > section.box {
+    width: 10vw;
+    height: 5.625vw;
+    object-fit: cover;
+    vertical-align: top;
+}

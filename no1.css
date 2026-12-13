@@ -18,3 +18,15 @@ body {
     background-color: greenyellow;
     overflow:hidden;
 }
+/* complementary-box */
+body > a > p {
+    width: fit-content;
+    background-color: white;
+    color: transparent;
+    mix-blend-mode: difference;
+    text-shadow: none;
+}
+
+body > a {
+    text-decoration: none;
+}

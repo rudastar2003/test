@@ -9,3 +9,10 @@ video {
 body {
     font-size: 0;
 }
+/* top-row-10vw */
+body > a > video {
+    width: 10vw;
+    height: 5.625vw;
+    object-fit: cover;
+    vertical-align: top;
+}

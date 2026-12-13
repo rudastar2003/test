@@ -15,3 +15,18 @@ section {
     left: 50vw;
     transform: translate(-50%, -50%);
 }
+p {
+    position: absolute;
+    top: 100%;
+    width: 100%;
+    font-size: 16px;
+    color: black;
+    text-align: center;
+}
+/* top-row-10vw */
+body > img, body > video, body > section.box {
+    width: 10vw;
+    height: 5.625vw;
+    object-fit: cover;
+    vertical-align: top;
+}

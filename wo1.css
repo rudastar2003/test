@@ -32,3 +32,19 @@ body {
 .v2 video {
     left: 72.5vw;
 }
+p {
+    position: absolute;
+    top: calc(50vh + 15vw * 9 / 32);
+    left: 65vw;
+    transform: translateX(-50%);
+    font-size: 16px;
+    color: black;
+    text-align: center;
+}
+/* top-row-10vw */
+body > img, body > video, body > section.box {
+    width: 10vw;
+    height: 5.625vw;
+    object-fit: cover;
+    vertical-align: top;
+}
