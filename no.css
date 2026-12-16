@@ -1,29 +1,31 @@
 * {
-    margin:0;
-    padding:0;
+    margin: 0;
+    padding: 0;
     box-sizing: border-box;
 }
-p {
-    font-size:3vh;
-    color: red;
-    position:absolute;
-    right:0;
-    bottom:0;
 
-}
 body {
     background-color: black;
-    overflow:hidden;
-}
-/* complementary-box */
-body > a > p {
-    width: fit-content;
-    background-color: white;
-    color: transparent;
-    mix-blend-mode: difference;
-    text-shadow: none;
+    overflow: hidden;
 }
 
-body > a {
-    text-decoration: none;
+a {
+    position: fixed;
+    right: 0;
+    bottom: 0;
+    width: 15vw;
+    display: block;
+}
+
+a img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+@media screen and (max-width: 900px) {
+    a {
+        width: 20vw;
+    }
 }

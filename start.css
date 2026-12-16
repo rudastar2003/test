@@ -1,32 +1,80 @@
+html::-webkit-scrollbar {
+    display: none;
+}
 * {
-    margin:0;
-    padding:0;
+    margin: 0;
+    padding: 0;
     box-sizing: border-box;
 }
+
 video, img {
-    height: 10vh;
+    width: 50vw;
+    height: calc(50vw * 9 / 16);
 }
+
 body {
     font-size: 0;
 }
+
 section {
     position: absolute;
     top: 50vh;
     left: 50vw;
     transform: translate(-50%, -50%);
 }
-p {
-    position: absolute;
-    top: 100%;
-    width: 100%;
-    font-size: 16px;
-    color: black;
-    text-align: center;
-}
-/* top-row-10vw */
+
 body > img, body > video, body > section.box {
     width: 10vw;
     height: 5.625vw;
     object-fit: cover;
     vertical-align: top;
+}
+
+@media screen and (max-width: 900px) {
+    img {
+        width: 20vw;
+        height: calc(20vw * 9 / 16);
+    }
+    body {
+        min-height: 200vh;
+    }
+    body > video, body > img {
+        position: fixed;
+        width: 20vw;
+        height: calc(20vw * 9 / 16);
+        object-fit: cover;
+        z-index: 1;
+    }
+    body > :nth-child(1) {
+        top: 0;
+        left: 0;
+    }
+    body > :nth-child(2) {
+        top: calc(20vw * 9 / 16);
+        left: 20vw;
+    }
+    body > :nth-child(3) {
+        top: calc(40vw * 9 / 16);
+        left: 40vw;
+    }
+    body > :nth-child(4) {
+        top: calc(40vw * 9 / 16);
+        left: 60vw;
+    }
+    section {
+    position: absolute;
+    width: 80vw;
+    top: auto;
+    bottom: 0;
+    left: 20vw;
+    transform: none;
+    display: flex;
+}
+    
+    section img {
+        width: 40vw;
+        height: calc(40vw * 9 / 16);
+        object-fit: cover;
+        display: block;
+    }
 }

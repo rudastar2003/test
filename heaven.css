@@ -21,11 +21,28 @@ video {
     position:absolute;
     width:100%;
 }
-
-/* top-row-10vw */
 body > a > .box {
     width: 10vw;
     height: 5.625vw;
     object-fit: cover;
     vertical-align: top;
+}
+@media screen and (max-width: 900px) {
+    .box {
+        width: 20vw;
+        height: calc(20vw * 9 / 16);
+    }
+    video {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        width: calc(100vw * 16 / 9);
+        height: 100vw;
+        transform: translate(-50%, -50%) rotate(90deg);
+        object-fit: contain;
+    }
+    body > a > .box {
+        width: 20vw;
+        height: calc(20vw * 9 / 16);
+    }
 }
